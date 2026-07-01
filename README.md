@@ -8,7 +8,7 @@
 
 Real-time food detection system built with a custom-trained **YOLOv11** model. Upload any food image to instantly detect and label food items with bounding boxes, using an adjustable confidence threshold.
 
-🚀 **Live Demo:** [Hugging Face Spaces](https://huggingface.co/spaces/d1wash/nutrivision)
+🚀 **Live Demo:** https://huggingface.co/spaces/d1wash/food-detection
 
 ---
 
